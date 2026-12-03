@@ -125,5 +125,6 @@ Mechanical engineering → AI and quantitative finance. Strong at decomposing pr
 prototyping fast with AI tools, and validation / risk thinking. Applying for graduate study
 starting in 2027. 中文（母語）· English (C1) · 日本語（基礎）.
 
-In **August–September 2026** I completed a mentored remote internship in quantitative
-research and data engineering.
+In **August–September 2026** I completed a remote, mentor-led research program in event-driven
+quantitative strategy research. I am open to remote internships from December 2026, working from
+Taiwan (UTC+8). [LinkedIn](https://www.linkedin.com/in/chih-chun-tsai-ncku/)
