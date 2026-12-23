@@ -32,6 +32,17 @@ FCLAgent ([arXiv:2510.12189](https://arxiv.org/abs/2510.12189)).
 The projects below are the experimental discipline that study runs on: pre-registration,
 single-use holdouts, and checkers that are themselves measured.
 
+### Robot learning and control
+
+- **[comfree-mpc-recheck](https://github.com/0Smallcat0/comfree-mpc-recheck)** — rerun of a
+  robot-hand paper (RSS 2025) with its released code, plus one check: each plan is played
+  forward in a copy of the simulator before it is used. In 510 new simulated trials the hand
+  drops the object 9 times instead of 39; with sensor error and an 80 ms delay, 104 instead
+  of 173.
+- **[keyframe-mnemonics-recheck](https://github.com/0Smallcat0/keyframe-mnemonics-recheck)** —
+  which key frames stay in a robot policy's memory when a cue stays in view, tested on the
+  released code of a NeurIPS 2026 paper.
+
 ### Strategy validation
 
 - **[trialgate](https://github.com/0Smallcat0/trialgate)** — stops you putting real money on
@@ -61,14 +72,15 @@ single-use holdouts, and checkers that are themselves measured.
 ### Analysis faithfulness
 
 - **[report-workflow](https://github.com/0Smallcat0/report-workflow)** — give your AI the
-  files you already have and one sentence; get back a Word document you can hand in. A
-  number, quote or reference that is not in your files never reaches the page, and you are
-  told which sentence and why. The gate calls no model. **89.1% recall / 0% false positives**
-  on a 73-case hand-audited red-team suite, and **0.11% false positives (11/10,000) / 99.6%
-  block precision** on HaluEval's 10,000 QA pairs, a public benchmark nobody here wrote. Its
-  reference checker caught 30 of 33 problem references in a hand-verified set of 104, and all
+  files you already have and one sentence; get back a Word document you can hand in. Numbers,
+  quotes and references that are not in your files are blocked, and you are told which
+  sentence and why. The gate calls no model. It blocks **41 of 46 planted errors (89.1%)
+  with no false alarm** on a 73-case hand-audited red-team suite. On HaluEval's 10,000 QA
+  pairs, a public benchmark nobody here wrote, it wrongly blocks **9 of 10,000 right
+  answers** and catches 24.9% of the false ones: it checks numbers and quotes, not general
+  knowledge. Its reference checker caught 30 of 33 problem references in a hand-verified set of 104, and all
   13 it called wrong were wrong. On [PyPI](https://pypi.org/project/report-workflow/) and
-  shipped as an MCP server for Claude Code, Codex and Cursor; 1,471 tests, CI green.
+  shipped as an MCP server for Claude Code, Codex and Cursor; 1,632 tests.
 - **[legal-agent](https://github.com/0Smallcat0/legal-agent)** — understand your situation
   before you pay a lawyer: describe the dispute in everyday words and get the governing
   Taiwan statutes, the steps from free mediation to court, and judgments citing the same
@@ -101,8 +113,16 @@ single-use holdouts, and checkers that are themselves measured.
   **[Open it](https://0smallcat0.github.io/mechanical-design-demos/)**. A CD-11 cycloidal
   reducer (3,000 rpm in, 272.7 rpm out, 11:1) you can explode, cut away and load harder,
   with forces, stress and bearing life calculated live from the same motion, plus
-  engineering drawings and STEP files. And a 4.2 × 5.0 m studio furnished with six real
-  IKEA Taiwan products, each built to the size on its product page.
+  engineering drawings and STEP files.
+- **[interactive-3d-room](https://github.com/0Smallcat0/interactive-3d-room)** — a 4.2 × 5.0 m
+  studio with six pieces of furniture, sized from IKEA Taiwan's product pages, that you can
+  walk through. **[Open it](https://0smallcat0.github.io/interactive-3d-room/)**.
+
+### Fixes sent to other projects (open, in review)
+
+- [maxun #1363](https://github.com/getmaxun/maxun/pull/1363): run dates stored in UTC
+- [agenta #9093](https://github.com/Agenta-AI/agenta/pull/9093): an agent is told about images it cannot receive inline
+- [rerun #13092](https://github.com/rerun-io/rerun/pull/13092): overwritten static data is reported across chunks
 
 ### Also
 
