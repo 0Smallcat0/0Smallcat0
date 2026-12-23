@@ -44,6 +44,11 @@ single-use holdouts, and checkers that are themselves measured.
   frame stays in view for five steps, success on one task falls from 100% to 0%; dropping
   repeated frames first brings it back to 100% without retraining.
 
+- **[tear-recheck](https://github.com/0Smallcat0/tear-recheck)** — a weakened robot arm keeps
+  its direction when all six axes are scaled together. With this change in the training
+  targets of a 2026 adaptation method, success in simulation rises from 43% to 60%, better on
+  all 16 test curves.
+
 ### Strategy validation
 
 - **[trialgate](https://github.com/0Smallcat0/trialgate)** — stops you putting real money on
