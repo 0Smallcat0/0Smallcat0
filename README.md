@@ -40,8 +40,9 @@ single-use holdouts, and checkers that are themselves measured.
   drops the object 9 times instead of 39; with sensor error and an 80 ms delay, 104 instead
   of 173.
 - **[keyframe-mnemonics-recheck](https://github.com/0Smallcat0/keyframe-mnemonics-recheck)** —
-  which key frames stay in a robot policy's memory when a cue stays in view, tested on the
-  released code of a NeurIPS 2026 paper.
+  a memory rule for a robot policy (NeurIPS 2026), tested on its released code. When each
+  frame stays in view for five steps, success on one task falls from 100% to 0%; dropping
+  repeated frames first brings it back to 100% without retraining.
 
 ### Strategy validation
 
@@ -80,7 +81,7 @@ single-use holdouts, and checkers that are themselves measured.
   answers** and catches 24.9% of the false ones: it checks numbers and quotes, not general
   knowledge. Its reference checker caught 30 of 33 problem references in a hand-verified set of 104, and all
   13 it called wrong were wrong. On [PyPI](https://pypi.org/project/report-workflow/) and
-  shipped as an MCP server for Claude Code, Codex and Cursor; 1,632 tests.
+  shipped as an MCP server for Claude Code, Codex and Cursor; more than 1,600 tests.
 - **[legal-agent](https://github.com/0Smallcat0/legal-agent)** — understand your situation
   before you pay a lawyer: describe the dispute in everyday words and get the governing
   Taiwan statutes, the steps from free mediation to court, and judgments citing the same
